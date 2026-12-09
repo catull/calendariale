@@ -1,5 +1,4 @@
 allowBuilds:
-  "@swc/core": true
   pnpm: true
 minimumReleaseAgeExclude:
   - "@typescript/typescript-aix-ppc64@7.0.2"
@@ -22,32 +21,27 @@ minimumReleaseAgeExclude:
   - "@typescript/typescript-sunos-x64@7.0.2"
   - "@typescript/typescript-win32-arm64@7.0.2"
   - "@typescript/typescript-win32-x64@7.0.2"
-  - "@voidzero-dev/vite-plus-core@0.2.6 || 8.4.0"
-  - "@voidzero-dev/vite-plus-darwin-arm64@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-darwin-x64@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-linux-x64-musl@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.2.6 || 1.9.0"
-  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.2.6 || 1.9.0"
-  - pnpm@12.27.0
+  - "@voidzero-dev/vite-plus-core@0.2.6 || 8.4.0 || 8.4.2000"
+  - "@voidzero-dev/vite-plus-darwin-arm64@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-darwin-x64@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-gnu@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-linux-arm64-musl@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-linux-x64-gnu@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-linux-x64-musl@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-win32-arm64-msvc@0.2.6 || 1.9.0 || 1.10.0"
+  - "@voidzero-dev/vite-plus-win32-x64-msvc@0.2.6 || 1.9.0 || 1.10.0"
+  - pnpm@12.28.0
   - typescript@7.0.2
-  - vite-plus@1.9.0
+  - vite-plus@1.10.0
   - vite@8.4.0
   - "@arethetypeswrong/cli@0.18.5"
   - "@arethetypeswrong/core@0.18.5"
   - "@types/node@26.6.4"
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
   vitest: 5.1.2
-  vite-plus: 1.9.0
+  vite-plus: 1.10.0
   "@vitest/coverage-v8": 5.1.2
 overrides:
   vite@*: "catalog:"
   vitest@*: "catalog:"
-peerDependencyRules:
-  allowAny:
-    - vitest
-  allowedVersions:
-    vitest: "*"
