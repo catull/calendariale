@@ -154,12 +154,12 @@
     "@types/node": "26.6.12",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
     "@vitest/coverage-v8": "catalog:",
-    "pnpm": "12.29.0",
+    "pnpm": "12.30.1",
     "rimraf": "6.1.5",
     "typescript": "7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
     "vitest": "catalog:"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
