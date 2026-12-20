@@ -47,9 +47,9 @@ minimumReleaseAgeExclude:
   - "@tsrs/win32-x64@7.1.0-rc.5"
   - tsrs@7.1.0-rc.5
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
   vitest: 5.1.2
-  vite-plus: 1.11.0
+  vite-plus: 1.11.1
   "@vitest/coverage-v8": 5.1.2
 overrides:
   vite@*: "catalog:"
