@@ -1,4 +1,4 @@
-import { amod, nthKday } from "../Astro";
+import { amod, jdnToWeekDay, nthKday } from "../Astro";
 import { INVALID_DAY, INVALID_WEEK, J0000, Month, WeekDay } from "../Const";
 
 import { GregorianCalendar } from "./GregorianCalendar";
@@ -25,11 +25,22 @@ export class IsoWeekCalendar {
     );
   }
 
-  private static validate(_year: number, week: number, day: number): void {
-    if (week < 1 || week > 53) {
+  private static isLongYear(year: number): boolean {
+    const primoGregorianJdn = GregorianCalendar.toJdn(year, 1, 1);
+    const ultimoGregorianJdn = GregorianCalendar.toJdn(year, 12, 31);
+
+    return (
+      WeekDay.THURSDAY === jdnToWeekDay(primoGregorianJdn) ||
+      WeekDay.THURSDAY === jdnToWeekDay(ultimoGregorianJdn)
+    );
+  }
+
+  private static validate(year: number, week: number, day: number): void {
+    const maxWeeks = IsoWeekCalendar.isLongYear(year) ? 53 : 52;
+
+    if (week < 1 || week > maxWeeks) {
       throw new CalendarDateValidationException(INVALID_WEEK);
     }
-
     if (day < 1 || day > 7) {
       throw new CalendarDateValidationException(INVALID_DAY);
     }

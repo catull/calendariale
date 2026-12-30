@@ -77,4 +77,15 @@ describe("ISO Week calendar spec", () => {
     expect(expected.week).toBe(actual.getWeek());
     expect(expected.day).toBe(actual.getDay());
   });
+
+  it("should validate week number in normal and long years", () => {
+    for (const year of [2015, 2020, 2026, 2032]) {
+      expect(() => cal.toJdn(year, 53, 1)).not.toThrow(INVALID_WEEK);
+    }
+    for (const year of [
+      2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2027, 2028, 2029, 2030, 2031,
+    ]) {
+      expect(() => cal.toJdn(year, 53, 1)).toThrow(INVALID_WEEK);
+    }
+  });
 });
