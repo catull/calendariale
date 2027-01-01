@@ -1347,8 +1347,8 @@ packages:
     resolution: {integrity: sha512-DyFP3BM/3YHTQOCUL/w0OZHR0lpKeGrxotcHWcqNEdnltqFwXVfhEBQ94eIo34AfQpo0rGki4cyIiftY06h2Fg==}
     engines: {node: 6.* || 8.* || >= 10.*}
 
-  glob@15.0.19:
-    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   has-flag@4.0.0:
@@ -2610,7 +2610,7 @@ snapshots:
 
   get-caller-file@2.0.5: {}
 
-  glob@15.0.19:
+  glob@15.0.20:
     dependencies:
       minimatch: 11.0.31
       path-scurry: 4.1.8
@@ -2850,7 +2850,7 @@ snapshots:
 
   rimraf@6.1.7:
     dependencies:
-      glob: 15.0.19
+      glob: 15.0.20
       package-json-from-dist: 1.0.1
 
   semver@7.8.6: {}
